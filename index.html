@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coiffeur Peterhans Mellingen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar">
+      <a class="logo" href="#home">
+        <span>Coiffeur</span>
+        Peterhans
+      </a>
+
+      <button class="menu-button" id="menuButton" aria-label="Navigation öffnen">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#ueber-uns">Über uns</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#zeiten">Öffnungszeiten</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Coiffeur in Mellingen</p>
+        <h1>Frische Schnitte, natürliche Farben und persönliche Beratung.</h1>
+        <p>
+          Ein modernes Redesign-Konzept für Coiffeur Peterhans: hell,
+          freundlich und klar aufgebaut für Kundinnen und Kunden aus Mellingen.
+        </p>
+        <div class="hero-buttons">
+          <a class="button primary-button" href="#kontakt">Termin anfragen</a>
+          <a class="button light-button" href="#services">Services ansehen</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="ueber-uns">
+      <div class="section-text">
+        <p class="eyebrow">Über uns</p>
+        <h2>Ein Salon mit Erfahrung, Stil und persönlicher Atmosphäre.</h2>
+      </div>
+      <p>
+        Coiffeur Peterhans steht für sorgfältige Arbeit, ehrliche Beratung und
+        ein gepflegtes Salon-Erlebnis. Ob klassischer Haarschnitt, moderne Farbe
+        oder Styling für besondere Anlässe: Im Mittelpunkt steht ein Look, der
+        zur Person passt.
+      </p>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-title">
+        <p class="eyebrow">Leistungen</p>
+        <h2>Services für Damen, Herren und Kinder.</h2>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <img src="schnitt.jpg" alt="Moderner Haarschnitt im Coiffeursalon">
+          <div>
+            <h3>Haarschnitt</h3>
+            <p>Präzise Schnitte, passend zu Gesicht, Haarstruktur und Alltag.</p>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img src="farbe.jpg" alt="Haarfarbe und Pflege im Coiffeursalon">
+          <div>
+            <h3>Farbe & Pflege</h3>
+            <p>Natürliche Farbergebnisse, Highlights und Pflege für gesundes Haar.</p>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img src="styling.jpg" alt="Professionelles Haarstyling">
+          <div>
+            <h3>Styling</h3>
+            <p>Föhnen, Formen und Styling für Alltag, Business oder besondere Momente.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="info-section" id="zeiten">
+      <div class="info-card">
+        <p class="eyebrow">Öffnungszeiten</p>
+        <h2>Wir freuen uns auf Ihren Besuch.</h2>
+        <div class="hours">
+          <div><span>Montag</span><strong>Geschlossen</strong></div>
+          <div><span>Dienstag - Freitag</span><strong>08:00 - 18:30</strong></div>
+          <div><span>Samstag</span><strong>08:00 - 14:00</strong></div>
+          <div><span>Sonntag</span><strong>Geschlossen</strong></div>
+        </div>
+      </div>
+
+      <div class="info-card contact-card" id="kontakt">
+        <p class="eyebrow">Adresse & Kontakt</p>
+        <h2>Coiffeur Peterhans</h2>
+        <p>Hauptstrasse 00<br>5507 Mellingen</p>
+        <p>
+          Telefon: <a href="tel:+41000000000">056 000 00 00</a><br>
+          E-Mail: <a href="mailto:info@coiffeur-peterhans.ch">info@coiffeur-peterhans.ch</a>
+        </p>
+        <button class="button primary-button" id="appointmentButton">Termin anfragen</button>
+        <p class="small-note" id="appointmentNote"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h2>Coiffeur Peterhans</h2>
+      <p>Redesign-Konzept für einen modernen Auftritt in Mellingen.</p>
+    </div>
+    <a href="#home">Nach oben</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
